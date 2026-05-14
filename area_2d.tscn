@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://heoy5ol6xdj6"]
+
+[ext_resource type="Script" uid="uid://c276kr5py1ltv" path="res://area_2d.gd" id="1_dl81w"]
+[ext_resource type="Texture2D" uid="uid://ci1ydskvdg67c" path="res://assets/img/kay.png" id="2_5rgpn"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_c0nl8"]
+radius = 43.0
+height = 200.0
+
+[node name="Area2D" type="Area2D"]
+script = ExtResource("1_dl81w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(10, -50)
+shape = SubResource("CapsuleShape2D_c0nl8")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-0.999985, -54)
+scale = Vector2(0.375776, 0.420807)
+texture = ExtResource("2_5rgpn")
